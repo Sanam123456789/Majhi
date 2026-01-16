@@ -1,0 +1,9 @@
+.card:has(input:checked){
+    background-color: black;
+    color: red;
+}
+.card{
+    background-color: aliceblue;
+    height: 300px;
+    width: 200px;
+}
